@@ -1,0 +1,7 @@
+export const MOCK_PRODUCTS = [
+  { id: 1, name: 'Blue Dream',        category: 'flower',       type: 'Sativa',  thc: '22%', size: '1/8 oz',      price: 28.00, oldPrice: 34.00, dispensary: 'Green Leaf Dispensary',  brand: 'Verano',       distance: 0.8, updated: 45,  hot: true,  priceDrop: 6,  trend: 'Lowest in 30d' },
+  { id: 2, name: 'Wedding Cake',      category: 'vapes',        type: 'Indica',  thc: '85%', size: '1g Cartridge', price: 38.00, oldPrice: 45.00, dispensary: 'Peak Dispensary',        brand: 'Bloom Brands', distance: 2.3, updated: 65,  hot: false, priceDrop: 7,  trend: 'Best Price'    },
+  { id: 3, name: 'OG Kush',           category: 'flower',       type: 'Indica',  thc: '24%', size: '1/4 oz',      price: 62.00, oldPrice: 75.00, dispensary: 'Mountain High',          brand: 'Cresco Labs',  distance: 1.2, updated: 240, hot: false, priceDrop: 13, trend: '30-Day Low'    },
+  { id: 4, name: 'Sour Diesel',       category: 'prerolls',     type: 'Sativa',  thc: '19%', size: '5pk',         price: 22.00, oldPrice: 28.00, dispensary: 'Terrapin',               brand: 'Verano',       distance: 3.1, updated: 120, hot: false, priceDrop: 6,  trend: 'Price Drop'    },
+  { id: 5, name: 'Strawberry Cough',  category: 'concentrates', type: 'Sativa',  thc: '78%', size: '1g',          price: 44.00, oldPrice: 55.00, dispensary: 'LivWell',                brand: 'Bloom Brands', distance: 3.1, updated: 800, hot: false, priceDrop: 11, trend: 'Best Price'    },
+];
